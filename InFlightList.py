@@ -2,7 +2,7 @@ import asyncio
 import numpy as np
 
 class InFlightList:
-    def __init__(self,threshold=0.9):
+    def __init__(self,threshold=0.8):
         self.entries = []
         self.lock = asyncio.Lock()
         self.threshold = threshold
