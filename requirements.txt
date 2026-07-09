@@ -1,0 +1,14 @@
+redis>=8.0
+sentence-transformers>=5.6
+transformers>=5.12
+# If you have an NVIDIA GPU, install a CUDA build instead of this default
+# CPU-only wheel, or torch.cuda.is_available() will be False and the model
+# will run on CPU (and disk-offload if it doesn't fit in RAM):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch>=2.12
+accelerate>=1.14
+numpy>=2.5
+matplotlib>=3.11
+fastapi>=0.139
+uvicorn[standard]>=0.50
+httpx>=0.28
